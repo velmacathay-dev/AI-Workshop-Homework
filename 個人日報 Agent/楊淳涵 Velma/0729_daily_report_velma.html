@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日進度報告 2026-07-29</title>
+<style>
+  :root{
+    --bg:#f4f5f7; --card:#ffffff; --ink:#1c1f26; --muted:#5b6472;
+    --line:#e5e8ee; --accent:#2f6f4f; --accent-soft:#e7f2ec;
+    --warn:#b4531a; --warn-soft:#fbeee4; --chip:#eef1f6;
+    --shadow:0 1px 3px rgba(20,25,35,.06),0 8px 24px rgba(20,25,35,.05);
+  }
+  @media (prefers-color-scheme:dark){
+    :root{
+      --bg:#14171c; --card:#1d222a; --ink:#e9edf3; --muted:#9aa4b2;
+      --line:#2b313b; --accent:#6fc79a; --accent-soft:#1e2b25;
+      --warn:#e8975a; --warn-soft:#2c2118; --chip:#262c36;
+      --shadow:0 1px 3px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.3);
+    }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,"PingFang TC","Noto Sans TC",Segoe UI,system-ui,sans-serif;
+    line-height:1.7;-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:820px;margin:0 auto;padding:40px 20px 64px;}
+  .hero{margin-bottom:28px;}
+  .hero .date{font-size:14px;letter-spacing:.06em;color:var(--muted);
+    text-transform:uppercase;font-weight:600;}
+  .hero h1{margin:8px 0 0;font-size:26px;line-height:1.4;font-weight:700;}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;
+    padding:22px 24px;margin-bottom:18px;box-shadow:var(--shadow);}
+  .card h2{margin:0 0 14px;font-size:17px;font-weight:700;display:flex;
+    align-items:center;gap:9px;}
+  .card h2 .ico{width:26px;height:26px;border-radius:8px;background:var(--accent-soft);
+    color:var(--accent);display:grid;place-items:center;font-size:15px;flex:none;}
+  .card.warn h2 .ico{background:var(--warn-soft);color:var(--warn);}
+  .group{margin:0 0 14px;}
+  .group:last-child{margin-bottom:0;}
+  .group .g-title{font-weight:600;font-size:15px;margin:0 0 6px;}
+  ul{margin:0;padding-left:20px;}
+  li{margin:4px 0;}
+  .content p{margin:0 0 10px;}
+  .content p:last-child{margin-bottom:0;}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px;}
+  .chip{background:var(--chip);border:1px solid var(--line);border-radius:999px;
+    padding:4px 12px;font-size:13px;color:var(--muted);}
+  .todo{color:var(--warn);font-weight:600;}
+  .foot{margin-top:26px;padding-top:16px;border-top:1px solid var(--line);
+    color:var(--muted);font-size:12.5px;display:flex;flex-wrap:wrap;
+    justify-content:space-between;gap:8px;}
+  a{color:var(--accent);text-decoration:none;}
+  a:hover{text-decoration:underline;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hero">
+    <div class="date">2026-07-29 · 每日進度報告</div>
+    <h1>今天主軸是打底：把每日進度報告工具建起來，安裝設計相關 skill，並完成 Git 與 .gitignore 等開發環境設定。</h1>
+  </div>
+
+  <section class="card">
+    <h2><span class="ico">✅</span>今天完成的事</h2>
+    <div class="content"><div class="group"><p class="g-title">每日進度報告工具</p><ul><li>擬定日報 Agent 的完整規格（輸入來源、五段內容、規則與驗收標準），並請 Claude 規劃執行方式與撰寫必要檔案。</li><li>用日報工具補產出 2026-07-28 的每日進度報告。</li><li>用日報工具補產出 2026-07-23 的每日進度報告。</li><li>開啟 report.html 所在資料夾，檢視產出的視覺化報告成果。</li></ul></div><div class="group"><p class="g-title">Skill 安裝與環境熟悉</p><ul><li>將 impeccable 這個 skill 安裝到本機 skills 資料夾。</li><li>將 skill-creator 這個 skill 安裝到本機 skills 資料夾。</li><li>釐清 skills 資料夾位置、打開 .claude 資料夾，並了解已安裝 skill 的使用方式。</li></ul></div><div class="group"><p class="g-title">開發環境設定</p><ul><li>安裝 Git。</li><li>建立 .gitignore，確保 .env、node_modules 與系統暫存檔不被 Git 追蹤。</li></ul></div></div>
+  </section>
+
+  <section class="card warn">
+    <h2><span class="ico">⚠️</span>遇到的問題與卡點</h2>
+    <div class="content"><ul><li>2026-07-28 明明有使用 Figma，日報工具卻沒抓到該日的 Figma 紀錄，收集器的 Figma 來源涵蓋範圍需再確認。</li></ul></div>
+  </section>
+
+  <section class="card">
+    <h2><span class="ico">📌</span>明天的計劃</h2>
+    <div class="content"><div class="group"><p class="g-title">進行中但尚未完成</p><ul><li>排查並修正日報收集器抓不到 Figma 紀錄的問題。</li></ul></div><div class="group"><p class="g-title">尚未開始</p><ul><li>實際運用已安裝的 impeccable 與 skill-creator（今天只完成安裝，尚未在真實案子驗證）。</li></ul></div></div>
+  </section>
+
+  <section class="card">
+    <h2><span class="ico">💡</span>延伸分析與建議</h2>
+    <div class="content"><ul><li>Figma 抓不到的根因需釐清：可能是 MCP 觸發紀錄未落地，或 collect.py 未涵蓋 Figma 的來源路徑，建議先鎖定資料來源再修。</li><li>今日 Codex、GPT-inbox 皆為 0 筆；若這些管道其實有使用，代表收集器涵蓋範圍可能有缺口，值得一併檢查。</li><li>今天內容多為工具建置與環境設定，屬基礎建設投資，尚未見產出型的設計工作，屬正常的前置階段。</li></ul></div>
+  </section>
+
+  <section class="card">
+    <h2><span class="ico">🎨</span>今天碰過的 Figma 檔</h2>
+    <div class="content"><p>今日無。</p></div>
+  </section>
+
+  <div class="foot">
+    <span>資料來源：Claude Code 5 場、Codex 0 場、GPT 0 則</span>
+    <span>產生時間：2026-07-29T14:14:14+08:00</span>
+  </div>
+</div>
+</body>
+</html>
